@@ -1,0 +1,18 @@
+[
+  {
+    "ailment": "hand pain",
+    "bloodGroup": "B+",
+    "id": 101,
+    "name": "suman bera",
+    "age": 22,
+    "phone": "8765870942"
+  },
+  {
+    "ailment": "fever",
+    "bloodGroup": "AB-",
+    "id": 105,
+    "name": "arkadip manna",
+    "age": 21,
+    "phone": "9076453790"
+  }
+]
