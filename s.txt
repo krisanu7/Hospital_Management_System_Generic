@@ -7,6 +7,7 @@ src\hospital\model\Doctor.java
 src\hospital\model\Patient.java
 src\hospital\model\Person.java
 src\hospital\repository\DoctorRepository.java
-src\hospital\repository\JsonRepository.java
+
 src\hospital\repository\PatientRepository.java
 src\hospital\view\ConsoleView.java
+src\hospital\database\DatabaseConnection.java

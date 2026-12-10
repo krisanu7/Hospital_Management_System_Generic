@@ -1,2 +1,16 @@
 /GsonTest.class
 /GsonTest.java
+# Environment files
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Compiled Java files
+out/
+*.class
+
+# IDE files
+.vscode/
+.idea/
